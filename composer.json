@@ -1,0 +1,50 @@
+{
+    "name": "ufriends/sdk",
+    "description": "Official PHP & Laravel SDK for Ufriends Developer API v1 (Nigerian VTU, Cheap Data, Airtime, Bills, NIN/BVN Identity Verification & Webhooks)",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://www.ufriends.com.ng/docs",
+    "keywords": [
+        "ufriends",
+        "nigeria",
+        "vtu",
+        "data-api",
+        "airtime",
+        "nin-verification",
+        "bvn-verification",
+        "laravel",
+        "sdk"
+    ],
+    "authors": [
+        {
+            "name": "Ufriends IT",
+            "email": "support@ufriends.com.ng",
+            "homepage": "https://www.ufriends.com.ng"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ufriends\\Sdk\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ufriends\\Sdk\\Laravel\\UfriendsServiceProvider"
+            ],
+            "aliases": {
+                "Ufriends": "Ufriends\\Sdk\\Laravel\\Facades\\Ufriends"
+            }
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
